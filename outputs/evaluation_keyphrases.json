@@ -1,0 +1,371 @@
+{
+  "annotations": "keyphrase_annotation_template.jsonl",
+  "num_annotated_articles": 30,
+  "avg_gold_per_article": 7.67,
+  "scale": "P/R/F1 x 100",
+  "relaxed_rules": {
+    "jaccard_threshold": 0.5,
+    "min_sub_len": 3,
+    "min_len_ratio": 0.4,
+    "assignment": "greedy 1-to-1 (exact prioritized)"
+  },
+  "models": {
+    "tfidf": {
+      "file": "keyphrases_tfidf.jsonl",
+      "raw": {
+        "exact": {
+          "num_articles": 30,
+          "total_matched": 6,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 2.5,
+            "precision_ci95": [
+              0.83,
+              5.0
+            ],
+            "recall": 3.44,
+            "recall_ci95": [
+              0.99,
+              6.67
+            ],
+            "f1": 2.86,
+            "f1_ci95": [
+              0.88,
+              5.58
+            ]
+          },
+          "micro": {
+            "precision": 2.5,
+            "recall": 2.61,
+            "f1": 2.55
+          }
+        },
+        "relaxed": {
+          "num_articles": 30,
+          "total_matched": 35,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 14.58,
+            "precision_ci95": [
+              10.42,
+              19.17
+            ],
+            "recall": 17.11,
+            "recall_ci95": [
+              12.0,
+              23.44
+            ],
+            "f1": 15.34,
+            "f1_ci95": [
+              11.07,
+              20.35
+            ]
+          },
+          "micro": {
+            "precision": 14.58,
+            "recall": 15.22,
+            "f1": 14.89
+          }
+        }
+      },
+      "homophone_norm": {
+        "exact": {
+          "num_articles": 30,
+          "total_matched": 6,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 2.5,
+            "precision_ci95": [
+              0.83,
+              5.0
+            ],
+            "recall": 3.44,
+            "recall_ci95": [
+              0.99,
+              6.67
+            ],
+            "f1": 2.86,
+            "f1_ci95": [
+              0.88,
+              5.58
+            ]
+          },
+          "micro": {
+            "precision": 2.5,
+            "recall": 2.61,
+            "f1": 2.55
+          }
+        },
+        "relaxed": {
+          "num_articles": 30,
+          "total_matched": 36,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 15.0,
+            "precision_ci95": [
+              11.25,
+              19.17
+            ],
+            "recall": 17.44,
+            "recall_ci95": [
+              12.33,
+              23.56
+            ],
+            "f1": 15.71,
+            "f1_ci95": [
+              11.48,
+              20.55
+            ]
+          },
+          "micro": {
+            "precision": 15.0,
+            "recall": 15.65,
+            "f1": 15.32
+          }
+        }
+      }
+    },
+    "tfidf_homophone_norm": {
+      "file": "keyphrases_tfidf_hnorm.jsonl",
+      "raw": {
+        "exact": {
+          "num_articles": 30,
+          "total_matched": 6,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 2.5,
+            "precision_ci95": [
+              0.83,
+              5.0
+            ],
+            "recall": 3.44,
+            "recall_ci95": [
+              0.99,
+              6.67
+            ],
+            "f1": 2.86,
+            "f1_ci95": [
+              0.88,
+              5.58
+            ]
+          },
+          "micro": {
+            "precision": 2.5,
+            "recall": 2.61,
+            "f1": 2.55
+          }
+        },
+        "relaxed": {
+          "num_articles": 30,
+          "total_matched": 36,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 15.0,
+            "precision_ci95": [
+              11.25,
+              19.17
+            ],
+            "recall": 17.67,
+            "recall_ci95": [
+              12.67,
+              23.78
+            ],
+            "f1": 15.82,
+            "f1_ci95": [
+              11.77,
+              20.61
+            ]
+          },
+          "micro": {
+            "precision": 15.0,
+            "recall": 15.65,
+            "f1": 15.32
+          }
+        }
+      },
+      "homophone_norm": {
+        "exact": {
+          "num_articles": 30,
+          "total_matched": 6,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 2.5,
+            "precision_ci95": [
+              0.83,
+              5.0
+            ],
+            "recall": 3.44,
+            "recall_ci95": [
+              0.99,
+              6.67
+            ],
+            "f1": 2.86,
+            "f1_ci95": [
+              0.88,
+              5.58
+            ]
+          },
+          "micro": {
+            "precision": 2.5,
+            "recall": 2.61,
+            "f1": 2.55
+          }
+        },
+        "relaxed": {
+          "num_articles": 30,
+          "total_matched": 37,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 15.42,
+            "precision_ci95": [
+              11.67,
+              19.58
+            ],
+            "recall": 18.0,
+            "recall_ci95": [
+              13.0,
+              24.11
+            ],
+            "f1": 16.19,
+            "f1_ci95": [
+              12.18,
+              20.79
+            ]
+          },
+          "micro": {
+            "precision": 15.42,
+            "recall": 16.09,
+            "f1": 15.74
+          }
+        }
+      }
+    },
+    "keybert": {
+      "file": "keyphrases_keybert.jsonl",
+      "raw": {
+        "exact": {
+          "num_articles": 30,
+          "total_matched": 11,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 4.58,
+            "precision_ci95": [
+              2.5,
+              6.67
+            ],
+            "recall": 5.56,
+            "recall_ci95": [
+              3.0,
+              8.45
+            ],
+            "f1": 4.89,
+            "f1_ci95": [
+              2.72,
+              7.33
+            ]
+          },
+          "micro": {
+            "precision": 4.58,
+            "recall": 4.78,
+            "f1": 4.68
+          }
+        },
+        "relaxed": {
+          "num_articles": 30,
+          "total_matched": 34,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 14.17,
+            "precision_ci95": [
+              9.58,
+              19.17
+            ],
+            "recall": 17.11,
+            "recall_ci95": [
+              10.78,
+              24.44
+            ],
+            "f1": 15.12,
+            "f1_ci95": [
+              10.12,
+              20.99
+            ]
+          },
+          "micro": {
+            "precision": 14.17,
+            "recall": 14.78,
+            "f1": 14.47
+          }
+        }
+      },
+      "homophone_norm": {
+        "exact": {
+          "num_articles": 30,
+          "total_matched": 11,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 4.58,
+            "precision_ci95": [
+              2.5,
+              6.67
+            ],
+            "recall": 5.56,
+            "recall_ci95": [
+              3.0,
+              8.45
+            ],
+            "f1": 4.89,
+            "f1_ci95": [
+              2.72,
+              7.33
+            ]
+          },
+          "micro": {
+            "precision": 4.58,
+            "recall": 4.78,
+            "f1": 4.68
+          }
+        },
+        "relaxed": {
+          "num_articles": 30,
+          "total_matched": 36,
+          "total_predicted": 240,
+          "total_gold": 230,
+          "macro": {
+            "precision": 15.0,
+            "precision_ci95": [
+              10.42,
+              19.58
+            ],
+            "recall": 17.78,
+            "recall_ci95": [
+              11.66,
+              25.0
+            ],
+            "f1": 15.86,
+            "f1_ci95": [
+              10.93,
+              21.44
+            ]
+          },
+          "micro": {
+            "precision": 15.0,
+            "recall": 15.65,
+            "f1": 15.32
+          }
+        }
+      }
+    }
+  }
+}

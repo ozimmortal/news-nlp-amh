@@ -1,0 +1,886 @@
+{
+  "sample_val_id": "news-41495833",
+  "sample_val_title": "የላስ ቬጋስ ጥቃት፡ የፓዶክ የሴት ጓደኛ ስለጥቃቱ 'አታውቅም' ነበር",
+  "experiments": {
+    "unigram_1_1": {
+      "config": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "min_df": 2,
+        "max_df": 0.95,
+        "max_features": null,
+        "use_stopwords": true,
+        "use_homophone_norm": false,
+        "sublinear_tf": true,
+        "norm": "l2"
+      },
+      "vocab": {
+        "vocab_size": 95932,
+        "ngram_counts": {
+          "1-gram": 95932
+        },
+        "lowest_idf_most_common": [
+          {
+            "term": "ሰዎች",
+            "idf": 1.5757
+          },
+          {
+            "term": "ቤት",
+            "idf": 1.7877
+          },
+          {
+            "term": "ምክንያት",
+            "idf": 1.9037
+          },
+          {
+            "term": "በዚህ",
+            "idf": 1.9149
+          },
+          {
+            "term": "•",
+            "idf": 1.9249
+          },
+          {
+            "term": "ከፍተኛ",
+            "idf": 1.9302
+          },
+          {
+            "term": "ከዚህ",
+            "idf": 1.9381
+          },
+          {
+            "term": "እንደሆነ",
+            "idf": 1.9766
+          },
+          {
+            "term": "ሲሉ",
+            "idf": 1.998
+          },
+          {
+            "term": "መንግሥት",
+            "idf": 2.0266
+          }
+        ],
+        "highest_idf_rarest": [
+          {
+            "term": "002",
+            "idf": 8.5604
+          },
+          {
+            "term": "016",
+            "idf": 8.5604
+          },
+          {
+            "term": "019",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ዶናልድ",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ይህንን",
+            "idf": 8.5604
+          },
+          {
+            "term": "1005",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ለመሆኑ",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ልክ",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹መተንፈስ",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹መንግሥት",
+            "idf": 8.5604
+          }
+        ]
+      },
+      "train_matrix": {
+        "shape": [
+          5761,
+          95932
+        ],
+        "dtype": "float64",
+        "non_zero_entries": 1472047,
+        "total_cells": 552664252,
+        "density": 0.002664,
+        "sparsity_pct": 99.7336,
+        "avg_nonzero_terms_per_doc": 255.52,
+        "sparse_memory_mb": 16.87,
+        "equivalent_dense_memory_gb": 4.12
+      },
+      "sample_doc_top_terms": [
+        {
+          "term": "ፓዶክ",
+          "score": 0.2957
+        },
+        {
+          "term": "ቬጋሱ",
+          "score": 0.2452
+        },
+        {
+          "term": "የላስ",
+          "score": 0.2286
+        },
+        {
+          "term": "እንደነበረው",
+          "score": 0.1564
+        },
+        {
+          "term": "የቁማር",
+          "score": 0.1498
+        },
+        {
+          "term": "ጓደኛውም",
+          "score": 0.1448
+        },
+        {
+          "term": "ከአሸባሪ",
+          "score": 0.1448
+        },
+        {
+          "term": "በኔቫዳ",
+          "score": 0.1409
+        },
+        {
+          "term": "የማምለጥ",
+          "score": 0.1409
+        },
+        {
+          "term": "ከማጥፋት",
+          "score": 0.135
+        }
+      ],
+      "val_matrix": {
+        "shape": [
+          719,
+          95932
+        ],
+        "dtype": "float64",
+        "non_zero_entries": 143882,
+        "total_cells": 68975108,
+        "density": 0.002086,
+        "sparsity_pct": 99.7914,
+        "avg_nonzero_terms_per_doc": 200.11,
+        "sparse_memory_mb": 1.65,
+        "equivalent_dense_memory_gb": 0.51
+      }
+    },
+    "bigram_1_2": {
+      "config": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_df": 0.95,
+        "max_features": null,
+        "use_stopwords": true,
+        "use_homophone_norm": false,
+        "sublinear_tf": true,
+        "norm": "l2"
+      },
+      "vocab": {
+        "vocab_size": 268903,
+        "ngram_counts": {
+          "1-gram": 95932,
+          "2-gram": 172971
+        },
+        "lowest_idf_most_common": [
+          {
+            "term": "ሰዎች",
+            "idf": 1.5757
+          },
+          {
+            "term": "ቤት",
+            "idf": 1.7877
+          },
+          {
+            "term": "ምክንያት",
+            "idf": 1.9037
+          },
+          {
+            "term": "በዚህ",
+            "idf": 1.9149
+          },
+          {
+            "term": "•",
+            "idf": 1.9249
+          },
+          {
+            "term": "ከፍተኛ",
+            "idf": 1.9302
+          },
+          {
+            "term": "ከዚህ",
+            "idf": 1.9381
+          },
+          {
+            "term": "እንደሆነ",
+            "idf": 1.9766
+          },
+          {
+            "term": "ሲሉ",
+            "idf": 1.998
+          },
+          {
+            "term": "መንግሥት",
+            "idf": 2.0266
+          }
+        ],
+        "highest_idf_rarest": [
+          {
+            "term": "›› በማለት",
+            "idf": 8.5604
+          },
+          {
+            "term": "0 05",
+            "idf": 8.5604
+          },
+          {
+            "term": "0 10",
+            "idf": 8.5604
+          },
+          {
+            "term": "›› ትላለች",
+            "idf": 8.5604
+          },
+          {
+            "term": "› ሲሉ",
+            "idf": 8.5604
+          },
+          {
+            "term": "000 ሰዎችን",
+            "idf": 8.5604
+          },
+          {
+            "term": "000 ሴቶች",
+            "idf": 8.5604
+          },
+          {
+            "term": "000 ቱትሲዎችና",
+            "idf": 8.5604
+          },
+          {
+            "term": "0 9",
+            "idf": 8.5604
+          },
+          {
+            "term": "0 65",
+            "idf": 8.5604
+          }
+        ]
+      },
+      "train_matrix": {
+        "shape": [
+          5761,
+          268903
+        ],
+        "dtype": "float64",
+        "non_zero_entries": 2140559,
+        "total_cells": 1549150183,
+        "density": 0.001382,
+        "sparsity_pct": 99.8618,
+        "avg_nonzero_terms_per_doc": 371.56,
+        "sparse_memory_mb": 24.52,
+        "equivalent_dense_memory_gb": 11.54
+      },
+      "sample_doc_top_terms": [
+        {
+          "term": "ፓዶክ",
+          "score": 0.2401
+        },
+        {
+          "term": "የላስ ቬጋሱ",
+          "score": 0.206
+        },
+        {
+          "term": "ቬጋሱ",
+          "score": 0.1991
+        },
+        {
+          "term": "የላስ",
+          "score": 0.1856
+        },
+        {
+          "term": "እንደነበረው",
+          "score": 0.127
+        },
+        {
+          "term": "የሚለው ጥያቄም",
+          "score": 0.1217
+        },
+        {
+          "term": "የቁማር",
+          "score": 0.1217
+        },
+        {
+          "term": "እቅድ እንደነበረው",
+          "score": 0.1217
+        },
+        {
+          "term": "ትናንት የአሜሪካ",
+          "score": 0.1217
+        },
+        {
+          "term": "ጥቃት ፈጻሚ",
+          "score": 0.1217
+        }
+      ],
+      "val_matrix": {
+        "shape": [
+          719,
+          268903
+        ],
+        "dtype": "float64",
+        "non_zero_entries": 194041,
+        "total_cells": 193341257,
+        "density": 0.001004,
+        "sparsity_pct": 99.8996,
+        "avg_nonzero_terms_per_doc": 269.88,
+        "sparse_memory_mb": 2.22,
+        "equivalent_dense_memory_gb": 1.44
+      }
+    },
+    "trigram_1_3": {
+      "config": {
+        "ngram_range": [
+          1,
+          3
+        ],
+        "min_df": 2,
+        "max_df": 0.95,
+        "max_features": null,
+        "use_stopwords": true,
+        "use_homophone_norm": false,
+        "sublinear_tf": true,
+        "norm": "l2"
+      },
+      "vocab": {
+        "vocab_size": 350277,
+        "ngram_counts": {
+          "1-gram": 95932,
+          "2-gram": 172971,
+          "3-gram": 81374
+        },
+        "lowest_idf_most_common": [
+          {
+            "term": "ሰዎች",
+            "idf": 1.5757
+          },
+          {
+            "term": "ቤት",
+            "idf": 1.7877
+          },
+          {
+            "term": "ምክንያት",
+            "idf": 1.9037
+          },
+          {
+            "term": "በዚህ",
+            "idf": 1.9149
+          },
+          {
+            "term": "•",
+            "idf": 1.9249
+          },
+          {
+            "term": "ከፍተኛ",
+            "idf": 1.9302
+          },
+          {
+            "term": "ከዚህ",
+            "idf": 1.9381
+          },
+          {
+            "term": "እንደሆነ",
+            "idf": 1.9766
+          },
+          {
+            "term": "ሲሉ",
+            "idf": 1.998
+          },
+          {
+            "term": "መንግሥት",
+            "idf": 2.0266
+          }
+        ],
+        "highest_idf_rarest": [
+          {
+            "term": "›› ብሎ",
+            "idf": 8.5604
+          },
+          {
+            "term": "0 05",
+            "idf": 8.5604
+          },
+          {
+            "term": "›› በማለት",
+            "idf": 8.5604
+          },
+          {
+            "term": "›› ትላለች",
+            "idf": 8.5604
+          },
+          {
+            "term": "› ሲሉ",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ዶናልድ ትራምፕ",
+            "idf": 8.5604
+          },
+          {
+            "term": "00 ድረስ",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ዶናልድ",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ይህንን",
+            "idf": 8.5604
+          },
+          {
+            "term": "00 ገደማ የኢትዮጵያ",
+            "idf": 8.5604
+          }
+        ]
+      },
+      "train_matrix": {
+        "shape": [
+          5761,
+          350277
+        ],
+        "dtype": "float64",
+        "non_zero_entries": 2373352,
+        "total_cells": 2017945797,
+        "density": 0.001176,
+        "sparsity_pct": 99.8824,
+        "avg_nonzero_terms_per_doc": 411.97,
+        "sparse_memory_mb": 27.18,
+        "equivalent_dense_memory_gb": 15.03
+      },
+      "sample_doc_top_terms": [
+        {
+          "term": "ፓዶክ",
+          "score": 0.2308
+        },
+        {
+          "term": "የላስ ቬጋሱ",
+          "score": 0.198
+        },
+        {
+          "term": "ቬጋሱ",
+          "score": 0.1914
+        },
+        {
+          "term": "የላስ",
+          "score": 0.1784
+        },
+        {
+          "term": "እንደነበረው",
+          "score": 0.1221
+        },
+        {
+          "term": "የምርመራ ቢሮ ኤፍ",
+          "score": 0.117
+        },
+        {
+          "term": "የቁማር",
+          "score": 0.117
+        },
+        {
+          "term": "ጥቃት ፈጻሚ",
+          "score": 0.117
+        },
+        {
+          "term": "ጥያቄም ምላሽ",
+          "score": 0.117
+        },
+        {
+          "term": "እንደነበር ፖሊስ ገልጿል",
+          "score": 0.117
+        }
+      ],
+      "val_matrix": {
+        "shape": [
+          719,
+          350277
+        ],
+        "dtype": "float64",
+        "non_zero_entries": 207255,
+        "total_cells": 251849163,
+        "density": 0.000823,
+        "sparsity_pct": 99.9177,
+        "avg_nonzero_terms_per_doc": 288.25,
+        "sparse_memory_mb": 2.37,
+        "equivalent_dense_memory_gb": 1.88
+      }
+    },
+    "unigram_1_1_homophone_norm": {
+      "config": {
+        "ngram_range": [
+          1,
+          1
+        ],
+        "min_df": 2,
+        "max_df": 0.95,
+        "max_features": null,
+        "use_stopwords": true,
+        "use_homophone_norm": true,
+        "sublinear_tf": true,
+        "norm": "l2"
+      },
+      "vocab": {
+        "vocab_size": 93275,
+        "ngram_counts": {
+          "1-gram": 93275
+        },
+        "lowest_idf_most_common": [
+          {
+            "term": "ሰዎች",
+            "idf": 1.5745
+          },
+          {
+            "term": "ቤት",
+            "idf": 1.7877
+          },
+          {
+            "term": "ምክንያት",
+            "idf": 1.9037
+          },
+          {
+            "term": "በዚህ",
+            "idf": 1.9149
+          },
+          {
+            "term": "•",
+            "idf": 1.9249
+          },
+          {
+            "term": "ከፍተኛ",
+            "idf": 1.9302
+          },
+          {
+            "term": "ከዚህ",
+            "idf": 1.9381
+          },
+          {
+            "term": "መንግስት",
+            "idf": 1.9619
+          },
+          {
+            "term": "እንደሆነ",
+            "idf": 1.9766
+          },
+          {
+            "term": "ሲሉ",
+            "idf": 1.998
+          }
+        ],
+        "highest_idf_rarest": [
+          {
+            "term": "‹‹ያ",
+            "idf": 8.5604
+          },
+          {
+            "term": "002",
+            "idf": 8.5604
+          },
+          {
+            "term": "016",
+            "idf": 8.5604
+          },
+          {
+            "term": "019",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ዶናልድ",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ይህንን",
+            "idf": 8.5604
+          },
+          {
+            "term": "1005",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ዘ",
+            "idf": 8.5604
+          },
+          {
+            "term": "‹‹ኮቫክስ››",
+            "idf": 8.5604
+          },
+          {
+            "term": "ነሸጥ",
+            "idf": 8.5604
+          }
+        ]
+      },
+      "train_matrix": {
+        "shape": [
+          5761,
+          93275
+        ],
+        "dtype": "float64",
+        "non_zero_entries": 1471159,
+        "total_cells": 537357275,
+        "density": 0.002738,
+        "sparsity_pct": 99.7262,
+        "avg_nonzero_terms_per_doc": 255.37,
+        "sparse_memory_mb": 16.86,
+        "equivalent_dense_memory_gb": 4.0
+      },
+      "sample_doc_top_terms": [
+        {
+          "term": "ፓዶክ",
+          "score": 0.2977
+        },
+        {
+          "term": "ቬጋሱ",
+          "score": 0.2469
+        },
+        {
+          "term": "የላስ",
+          "score": 0.2302
+        },
+        {
+          "term": "እንደነበረው",
+          "score": 0.1575
+        },
+        {
+          "term": "የቁማር",
+          "score": 0.1509
+        },
+        {
+          "term": "ጓደኛውም",
+          "score": 0.1458
+        },
+        {
+          "term": "ከአሸባሪ",
+          "score": 0.1458
+        },
+        {
+          "term": "በኔቫዳ",
+          "score": 0.1419
+        },
+        {
+          "term": "የማምለጥ",
+          "score": 0.1419
+        },
+        {
+          "term": "ከማጥፋት",
+          "score": 0.1359
+        }
+      ],
+      "val_matrix": {
+        "shape": [
+          719,
+          93275
+        ],
+        "dtype": "float64",
+        "non_zero_entries": 144026,
+        "total_cells": 67064725,
+        "density": 0.002148,
+        "sparsity_pct": 99.7852,
+        "avg_nonzero_terms_per_doc": 200.31,
+        "sparse_memory_mb": 1.65,
+        "equivalent_dense_memory_gb": 0.5
+      }
+    },
+    "trigram_1_3_homophone_norm": {
+      "config": {
+        "ngram_range": [
+          1,
+          3
+        ],
+        "min_df": 2,
+        "max_df": 0.95,
+        "max_features": null,
+        "use_stopwords": true,
+        "use_homophone_norm": true,
+        "sublinear_tf": true,
+        "norm": "l2"
+      },
+      "vocab": {
+        "vocab_size": 352229,
+        "ngram_counts": {
+          "1-gram": 93275,
+          "2-gram": 175288,
+          "3-gram": 83666
+        },
+        "lowest_idf_most_common": [
+          {
+            "term": "ሰዎች",
+            "idf": 1.5745
+          },
+          {
+            "term": "ቤት",
+            "idf": 1.7877
+          },
+          {
+            "term": "ምክንያት",
+            "idf": 1.9037
+          },
+          {
+            "term": "በዚህ",
+            "idf": 1.9149
+          },
+          {
+            "term": "•",
+            "idf": 1.9249
+          },
+          {
+            "term": "ከፍተኛ",
+            "idf": 1.9302
+          },
+          {
+            "term": "ከዚህ",
+            "idf": 1.9381
+          },
+          {
+            "term": "መንግስት",
+            "idf": 1.9619
+          },
+          {
+            "term": "እንደሆነ",
+            "idf": 1.9766
+          },
+          {
+            "term": "ሲሉ",
+            "idf": 1.998
+          }
+        ],
+        "highest_idf_rarest": [
+          {
+            "term": "›› ብሎ",
+            "idf": 8.5604
+          },
+          {
+            "term": "0 05",
+            "idf": 8.5604
+          },
+          {
+            "term": "0 10",
+            "idf": 8.5604
+          },
+          {
+            "term": "›› ትላለች",
+            "idf": 8.5604
+          },
+          {
+            "term": "00 ድረስ",
+            "idf": 8.5604
+          },
+          {
+            "term": "›› በማለት",
+            "idf": 8.5604
+          },
+          {
+            "term": "00 ገደማ የኢትዮጵያ",
+            "idf": 8.5604
+          },
+          {
+            "term": "000 2",
+            "idf": 8.5604
+          },
+          {
+            "term": "000 3",
+            "idf": 8.5604
+          },
+          {
+            "term": "000 ሞተዋል",
+            "idf": 8.5604
+          }
+        ]
+      },
+      "train_matrix": {
+        "shape": [
+          5761,
+          352229
+        ],
+        "dtype": "float64",
+        "non_zero_entries": 2402214,
+        "total_cells": 2029191269,
+        "density": 0.001184,
+        "sparsity_pct": 99.8816,
+        "avg_nonzero_terms_per_doc": 416.98,
+        "sparse_memory_mb": 27.51,
+        "equivalent_dense_memory_gb": 15.12
+      },
+      "sample_doc_top_terms": [
+        {
+          "term": "ፓዶክ",
+          "score": 0.232
+        },
+        {
+          "term": "የላስ ቬጋሱ",
+          "score": 0.1991
+        },
+        {
+          "term": "ቬጋሱ",
+          "score": 0.1924
+        },
+        {
+          "term": "የላስ",
+          "score": 0.1794
+        },
+        {
+          "term": "እንደነበረው",
+          "score": 0.1227
+        },
+        {
+          "term": "የምርመራ ቢሮ ኤፍ",
+          "score": 0.1176
+        },
+        {
+          "term": "የቁማር",
+          "score": 0.1176
+        },
+        {
+          "term": "ጥያቄም ምላሽ",
+          "score": 0.1176
+        },
+        {
+          "term": "እንደነበር ፖሊስ ገልጿል",
+          "score": 0.1176
+        },
+        {
+          "term": "ቬጋሱ ጥቃት",
+          "score": 0.1176
+        }
+      ],
+      "val_matrix": {
+        "shape": [
+          719,
+          352229
+        ],
+        "dtype": "float64",
+        "non_zero_entries": 209950,
+        "total_cells": 253252651,
+        "density": 0.000829,
+        "sparsity_pct": 99.9171,
+        "avg_nonzero_terms_per_doc": 292.0,
+        "sparse_memory_mb": 2.41,
+        "equivalent_dense_memory_gb": 1.89
+      }
+    }
+  }
+}
