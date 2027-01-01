@@ -1,5 +1,6 @@
-"""Evaluation of the generated summaries.
+"""Evaluation of generated summaries and extracted keyphrases.
 
-- ``rouge`` : automatic scores that compare each summary with the human reference
-- ``human`` : rating sheet for people, and the script that counts their ratings
+- ``rouge``             : automatic ROUGE-1/2/L scores for summaries
+- ``human``             : blinded Excel rating sheet for summaries and scoring script
+- ``keyphrase_metrics`` : normalized exact and relaxed Precision/Recall/F1 for keyphrases
 """
