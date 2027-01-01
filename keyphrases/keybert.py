@@ -70,16 +70,17 @@ def find_known_phrases(
     wanted = {p for doc in documents for p in generate_candidates(doc["text"], ngram_range)}
     article_counts: Counter[str] = Counter()
     for text in train_texts:
-        words = clean_text(text).split()
-        # The set counts a phrase once per article, however often it is repeated there.
-        article_counts.update(
-            {
-                phrase
-                for n in range(ngram_range[0], ngram_range[1] + 1)
-                for phrase in (" ".join(words[i : i + n]) for i in range(len(words) - n + 1))
-                if phrase in wanted
-            }
-        )
+        # Count each phrase at most once per article, strictly within sentence boundaries
+        # to match generate_candidates().
+        found: set[str] = set()
+        for sentence in segment_sentences(text):
+            words = clean_text(sentence).split()
+            for n in range(ngram_range[0], ngram_range[1] + 1):
+                for i in range(len(words) - n + 1):
+                    phrase = " ".join(words[i : i + n])
+                    if phrase in wanted:
+                        found.add(phrase)
+        article_counts.update(found)
     most = MAX_DF * len(train_texts)
     return {phrase for phrase, count in article_counts.items() if MIN_DF <= count <= most}
 
